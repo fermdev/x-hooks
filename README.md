@@ -3,9 +3,11 @@
 A Muse skill for writing opening lines for X posts, threads, and carousels.
 
 Five hook families — results/proof, launch/news, hot take, how-to/playbook,
-and list/breakdown — with fill-in templates and usage rules. Every bracket
-must be filled with a real number, name, or result; invented metrics are
-explicitly banned.
+and list/breakdown — 50 fill-in templates total, a filled example and
+Indonesian variants per family, a selection process (deliver 3-5 options,
+rank, recommend one), voice-matching rules, and thread/carousel structure
+beyond line one. Every bracket must be filled with a real number, name, or
+result; invented metrics are explicitly banned.
 
 ## Install
 
